@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eyangakithi Medicals – Door to Door with Hope</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400&family=Georgia&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="Styles/main.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<header id="navbar">
+  <div class="nav-container">
+
+    <a class="nav-logo" href="#hero">
+      <!--
+        LOGO OPTIONS — uncomment whichever you use:
+
+        Option A: Image logo (recommended once you have the file)-->
+        <div class="logo-img-wrap">
+          <img src="images/logo.png" alt="Eyangakithi Medicals" class="logo-img">
+        </div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">Eyangakithi Medicals</div>
+        <span class="logo-sub">KwaZulu-Natal & Gauteng</span>
+        <div class="logo-tagline-nav">Door to Door with Hope</div>
+      </div>
+    </a>
+
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero"      class="nav-link active">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#services"  class="nav-link">Services</a></li>
+        <li><a href="#locations" class="nav-link">Locations</a></li>
+        <li><a href="#contact"   class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">
+      <i class='bx bx-menu' id="iconOpen"></i>
+      <i class='bx bx-x'    id="iconClose" style="display:none"></i>
+    </div>
+
+  </div>
+</header>
+
+<!-- ══ MOBILE MENU ══ -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#hero"      onclick="closeMob()">Home</a>
+  <a href="#about"     onclick="closeMob()">About</a>
+  <a href="#services"  onclick="closeMob()">Services</a>
+  <a href="#locations" onclick="closeMob()">Locations</a>
+  <a href="#contact"   onclick="closeMob()">Contact</a>
+</div>
+
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">24hr Service · 7 Days a Week · Dr. RB Nxumalo MD</div>
+    <h1>Healthcare That Comes<br>to <em>Your</em> Door</h1>
+    <p>
+      Eyangakithi Medicals brings expert, compassionate medical care to communities
+      across KwaZulu-Natal and Gauteng. We examine, explain, and treat — using
+      Western medicine and the Applied Metabolic Method.
+    </p>
+    <div class="hero-buttons">
+      <a class="btn" href="#services">Our Services</a>
+      <a class="btn-outline1" href="#contact">Book a Consultation</a>
+    </div>
+  </div>
+
+  <div class="hero-stats-bar">
+    <div class="hero-stat">
+      <span class="num">8+</span>
+      <span class="lbl">Branches in KZN</span>
+    </div>
+    <div class="hero-stat">
+      <span class="num">24/7</span>
+      <span class="lbl">Always Open</span>
+    </div>
+    <div class="hero-stat">
+      <span class="num">2</span>
+      <span class="lbl">Provinces Served</span>
+    </div>
+    <div class="hero-stat">
+      <span class="num">Dr. RB</span>
+      <span class="lbl">Nxumalo · Lic. MD</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>All Clinical Condition Treatment</span>
+    <span>Wound Cleaning & Care</span>
+    <span>STOMA Service</span>
+    <span>ECG Service</span>
+    <span>Scans & Imaging</span>
+    <span>Prenatal Care & Clinic</span>
+    <span>Overnight Observation</span>
+    <span>Applied Metabolic Method</span>
+    <span>All Clinical Condition Treatment</span>
+    <span>Wound Cleaning & Care</span>
+    <span>STOMA Service</span>
+    <span>ECG Service</span>
+    <span>Scans & Imaging</span>
+    <span>Prenatal Care & Clinic</span>
+    <span>Overnight Observation</span>
+    <span>Applied Metabolic Method</span>
+  </div>
+</div>
+
+
+<!-- ══ ABOUT ══ -->
+<section class="about-intro" id="about">
+  <div class="about-intro-inner">
+
+    <span class="section-tag">Who We Are</span>
+    <h2 class="section-heading">Door to Door with Hope</h2>
+    <p class="section-sub">
+      Eyangakithi Medicals was founded by Dr. RB Nxumalo with one mission: bring quality, honest
+      healthcare to every South African community — no matter how far from a city centre.
+    </p>
+
+    <!-- Row 1: Image left, text right -->
+    <div class="about-row">
+
+      <div class="about-img-wrap">
+        <!-- Replace with: <img src="images/clinic.jpg" alt="Eyangakithi Clinic"> -->
+        <div class="about-img-placeholder">
+          <img src="images/img2.png" alt="">
+        </div>
+        <div class="about-img-tag">Our Clinics · KwaZulu-Natal</div>
+      </div>
+
+      <div class="about-text-col">
+        <span class="section-tag">Our Philosophy</span>
+        <h3 class="section-heading" style="font-size:clamp(22px,2.8vw,30px)">We Examine, Explain & Treat</h3>
+        <div class="about-paragraphs">
+          <p>
+            At Eyangakithi Medicals, we believe every patient deserves to fully understand
+            what is happening in their own body. We examine and tell our patients exactly
+            what has gone wrong, what symptoms they are experiencing, and we manage
+            the root cause of their ailment — not just the symptoms.
+          </p>
+          <p>
+            We use Western medical management to care for every patient. We are not
+            sangomas — we are qualified medical professionals committed to evidence-based
+            care delivered with dignity and compassion.
+          </p>
+          <p>
+            Our branch clinics serve as your first point of contact. You are assessed,
+            stabilised and referred to our main hospital only when necessary — ensuring
+            you receive exactly the level of care your condition requires.
+          </p>
+        </div>
+
+        <div class="dr-card">
+        <div class="dr-avatar">
+          <i class='bx bx-user-circle'></i>
+        </div>
+          <div>
+            <div class="dr-name">Dr. RB Nxumalo</div>
+            <div class="dr-title">Lic. MD · Applied Metabolic Method · Founder</div>
+            <p class="dr-quote">"We examine and tell our patients what has gone wrong — and we manage the cause, not just the symptoms."</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 3-image strip -->
+    <div class="about-img-strip">
+      <div class="about-img-strip-item">
+        <div class="strip-ph" style="background:linear-gradient(135deg,#0D1B40,#1a3a5c)">
+            <img src="images/img3.png" alt="">
+        </div>
+        <div class="strip-label">Clinical Care <span>· KZN</span></div>
+      </div>
+      <div class="about-img-strip-item">
+        <div class="strip-ph" style="background:linear-gradient(135deg,#8B0000,#C8102E)">
+            <img src="images/img4.png" alt="">
+        </div>
+        <div class="strip-label">Prenatal Clinic <span>· Durban</span></div>
+      </div>
+      <div class="about-img-strip-item">
+        <div class="strip-ph" style="background:linear-gradient(135deg,#0e4a54,#1E8FA4)">
+            <img src="images/img5.png" alt="">
+        </div>
+        <div class="strip-label">ECG & Scans <span>· Branches</span></div>
+      </div>
+    </div>
+
+    <!-- Row 2: Text left, image right -->
+    <div class="about-row reverse">
+
+      <div class="about-img-wrap">
+        <div class="about-img-placeholder">
+          <img src="images/img6.png" alt="">
+        </div>
+        <div class="about-img-tag">Serving Communities · Since Founding</div>
+      </div>
+
+      <div class="about-text-col">
+        <span class="section-tag">Our Reach</span>
+        <h3 class="section-heading" style="font-size:clamp(22px,2.8vw,30px)">Spread Across KZN & Gauteng</h3>
+        <div class="about-paragraphs">
+          <p>
+            From our main hospital in Durban's CBD — 320 West Street, Floor 16, Room 12 —
+            to branch clinics in Ulundi, Vryheid, Bergiville, Nongoma, Richards Bay and
+            Hlabisa, Eyangakithi Medicals is present where you need us most.
+          </p>
+          <p>
+            We also serve patients in Germiston, Gauteng — extending our "door to door"
+            philosophy beyond the borders of KwaZulu-Natal to communities in South Africa's
+            economic heartland.
+          </p>
+          <p>
+            Every branch is equipped to handle initial assessments, emergency stabilisation,
+            wound care, prenatal checks and more — with seamless referral pathways to the
+            main hospital for complex cases.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div><!-- /about-intro-inner -->
+</section>
+
+
+<!-- ══ SERVICES ══ -->
+<section class="services" id="services">
+  <div class="services-hdr">
+    <div>
+      <span class="section-tag">What We Offer</span>
+      <h2 class="section-heading">Our Medical Services</h2>
+    </div>
+    <p class="right-note">Comprehensive care at every branch, with advanced services at our main Durban hospital.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="svc-card featured">
+      <div class="svc-icon"><i class='bx bx-building-house'></i></div>
+      <h3>Overnight Observation & Admissions</h3>
+      <p>Patients requiring monitoring are admitted for overnight observation with continuous nursing and physician oversight.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-plus-medical'></i></div>
+      <h3>All Clinical Conditions</h3>
+      <p>Comprehensive consultation and treatment for acute and chronic conditions using evidence-based Western medicine.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-first-aid'></i></div>
+      <h3>Wound Cleaning & Care</h3>
+      <p>Professional wound assessment, cleaning, dressing and ongoing management to ensure proper healing.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-heart-circle'></i></div>
+      <h3>ECG Service</h3>
+      <p>On-site electrocardiogram testing for cardiac monitoring, arrhythmia detection and heart health assessments.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-scan'></i></div>
+      <h3>Scans & Imaging</h3>
+      <p>Diagnostic scanning services to support accurate diagnosis across a range of conditions and presentations.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-user-check'></i></div>
+      <h3>Prenatal Care & Clinic</h3>
+      <p>Dedicated maternal health support including prenatal check-ups and monitoring throughout pregnancy.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-body'></i></div>
+      <h3>STOMA Service</h3>
+      <p>Specialist stoma care, management and patient education delivered with dignity and clinical expertise.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-leaf'></i></div>
+      <h3>Applied Metabolic Method</h3>
+      <p>Dr. Nxumalo's unique approach to identifying the metabolic root cause of disease and managing it at source.</p>
+    </div>
+    <div class="svc-card">
+      <div class="svc-icon"><i class='bx bx-git-branch'></i></div>
+      <h3>Branch Clinic Referrals</h3>
+      <p>Our satellite clinics serve as first points of contact, managing care and coordinating transfer when needed.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ LOCATIONS ══ -->
+<section class="locations" id="locations">
+  <span class="section-tag">Where to Find Us</span>
+  <h2 class="section-heading">Our Branches Across South Africa</h2>
+  <p class="section-sub">Walk into any branch for an initial consultation. We assess, stabilise and refer to our main hospital when required.</p>
+
+  <div class="locations-grid">
+    <div class="loc-card main">
+      <div class="loc-badge">Main Hospital</div>
+      <div class="loc-icon"><i class='bx bx-building-house'></i></div>
+      <h4>Durban – West Street</h4>
+      <p>320 West Street, Floor 16, Room 12, Durban, KZN</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Ulundi</h4>
+      <p>KwaZulu-Natal Branch Clinic</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Vryheid</h4>
+      <p>KwaZulu-Natal Branch Clinic</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Bergiville</h4>
+      <p>KwaZulu-Natal Branch Clinic</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Nongoma</h4>
+      <p>KwaZulu-Natal Branch Clinic</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Richards Bay</h4>
+      <p>KwaZulu-Natal Branch Clinic</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Hlabisa</h4>
+      <p>KwaZulu-Natal Branch Clinic</p>
+    </div>
+    <div class="loc-card">
+      <div class="loc-icon"><i class='bx bx-map-pin'></i></div>
+      <h4>Germiston</h4>
+      <p>Gauteng Branch Clinic</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ 24HR BAND ══ -->
+<section class="band">
+  <div>
+    <h2>24-Hour Service,<br>Every Day of the Year.</h2>
+    <p>Medical emergencies don't follow a schedule. Eyangakithi Medicals is always open — round-the-clock care across all branches so help is never far away.</p>
+  </div>
+  <div class="band-feats">
+    <div class="band-feat">
+      <div class="band-feat-ico"><i class='bx bx-time-five'></i></div>
+      <div class="band-feat-txt">
+        <strong>Open 24 Hours</strong>
+        <span>No appointment needed for emergencies</span>
+      </div>
+    </div>
+    <div class="band-feat">
+      <div class="band-feat-ico"><i class='bx bx-calendar-check'></i></div>
+      <div class="band-feat-txt">
+        <strong>7 Days a Week</strong>
+        <span>Including public holidays and weekends</span>
+      </div>
+    </div>
+    <div class="band-feat">
+      <div class="band-feat-ico"><i class='bx bx-bed'></i></div>
+      <div class="band-feat-txt">
+        <strong>Overnight Admission</strong>
+        <span>Monitored observation when you need it most</span>
+      </div>
+    </div>
+    <div class="band-feat">
+      <div class="band-feat-ico"><i class='bx bx-transfer'></i></div>
+      <div class="band-feat-txt">
+        <strong>Rapid Referral Network</strong>
+        <span>Seamless branch-to-hospital coordination</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CONTACT ══ -->
+<section class="contact" id="contact">
+  <div class="contact-grid">
+
+    <div>
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-heading">Book a Consultation</h2>
+      <p class="section-sub">Reach out to your nearest Eyangakithi branch or contact us directly. We are here to help — 24 hours a day.</p>
+
+      <div class="contact-items">
+        <div class="c-item">
+          <div class="c-ico"><i class='bx bx-phone'></i></div>
+          <div>
+            <div class="c-ico-label">Phone</div>
+            <div class="c-ico-val">076 620 4598<br>076 166 0394<br>064 077 1853</div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico"><i class='bxl bxl-whatsapp'></i></div>
+          <div>
+            <div class="c-ico-label">WhatsApp / Mobile</div>
+            <div class="c-ico-val">+27 82 475 1005</div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico"><i class='bx bx-map'></i></div>
+          <div>
+            <div class="c-ico-label">Main Hospital</div>
+            <div class="c-ico-val">320 West Street, Floor 16, Room 12<br>Durban, KwaZulu-Natal</div>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico"><i class='bx bx-time'></i></div>
+          <div>
+            <div class="c-ico-label">Hours</div>
+            <div class="c-ico-val">Open 24 hours · 7 days a week</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Thabo">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Dlamini">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="+27 XX XXX XXXX">
+      </div>
+      <div class="form-group">
+        <label>Nearest Branch</label>
+        <select>
+          <option value="">Select a branch...</option>
+          <option>Durban – West Street (Main Hospital)</option>
+          <option>Ulundi</option>
+          <option>Vryheid</option>
+          <option>Bergiville</option>
+          <option>Nongoma</option>
+          <option>Richards Bay</option>
+          <option>Hlabisa</option>
+          <option>Germiston, Gauteng</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Reason for Visit</label>
+        <select>
+          <option value="">Select service...</option>
+          <option>General Consultation</option>
+          <option>Prenatal Care</option>
+          <option>Wound Care</option>
+          <option>ECG / Scans</option>
+          <option>STOMA Service</option>
+          <option>Overnight Admission</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Additional Message</label>
+        <textarea rows="4" placeholder="Tell us briefly about your health concern..."></textarea>
+      </div>
+      <button class="btn-submit" onclick="alert('Thank you! We will be in touch shortly.')">Send Message &rarr;</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="emergency-bar">
+    <div class="em-ico"><i class='bx bx-alarm-exclamation'></i></div>
+    <div>
+      <strong>Medical Emergency? Call Us Now.</strong>
+      <p>Open 24 hours · 7 days a week · Including weekends & public holidays</p>
+    </div>
+    <a href="tel:0766204598"><i class='bx bx-phone-call' style="margin-right:6px"></i>076 620 4598</a>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <!--
+        FOOTER LOGO — uncomment when image is ready:-->
+        <img src="images/logo.png" alt="Eyangakithi Medicals" class="footer-logo-img">
+      
+      <div class="f-name">Eyangakithi Medicals</div>
+      <span class="f-tag">Door to Door with Hope</span>
+      <p>Founded by Dr. RB Nxumalo, Eyangakithi Medicals is committed to bringing quality, honest, and compassionate healthcare to every corner of KwaZulu-Natal and Gauteng.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="#services"><i class='bx bx-chevron-right'></i> Clinical Treatment</a>
+      <a href="#services"><i class='bx bx-chevron-right'></i> Wound Care</a>
+      <a href="#services"><i class='bx bx-chevron-right'></i> ECG & Scans</a>
+      <a href="#services"><i class='bx bx-chevron-right'></i> Prenatal Care</a>
+      <a href="#services"><i class='bx bx-chevron-right'></i> STOMA Service</a>
+      <a href="#services"><i class='bx bx-chevron-right'></i> Overnight Admissions</a>
+    </div>
+    <div class="footer-col">
+      <h5>Branches</h5>
+      <a href="#locations"><i class='bx bx-chevron-right'></i> Durban (Main Hospital)</a>
+      <a href="#locations"><i class='bx bx-chevron-right'></i> Ulundi</a>
+      <a href="#locations"><i class='bx bx-chevron-right'></i> Vryheid · Bergiville</a>
+      <a href="#locations"><i class='bx bx-chevron-right'></i> Nongoma · Hlabisa</a>
+      <a href="#locations"><i class='bx bx-chevron-right'></i> Richards Bay</a>
+      <a href="#locations"><i class='bx bx-chevron-right'></i> Germiston, Gauteng</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footerYear"></span> Eyangakithi Medicals. Dr. RB Nxumalo – Lic. MD. All rights reserved.</p>
+    <p>Serving KwaZulu-Natal & Gauteng</p>
+  </div>
+</footer>
+
+<!-- Floating call button -->
+<a href="tel:0766204598" class="float-call">
+  <i class='bx bx-phone-call'></i> Call Now
+</a>
+
+<!-- Scroll to top -->
+<button id="scrollTop" aria-label="Scroll to top">
+  <i class='bx bx-chevron-up'></i>
+</button>
+
+<script src="JS/main.js"></script>
+</body>
+</html>
